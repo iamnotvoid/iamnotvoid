@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hi there! 👋
+I'm **VOID**, a passionate **Frontend Web Developer**, **Designer** based in 🇱🇰 Sri Lanka.  
+I design modern digital experiences, build scalable apps, and create automation tools powered by AI.
 
-<!--
-**iamnotvoid/iamnotvoid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently building: **FounderMax** — an AI-powered web & app builder inspired by Cursor + Framer.
 
-Here are some ideas to get you started:
+## ⚡ My Skills  
+### 🚀 Languages  
+[![My Skills](https://skillicons.dev/icons?i=javascript,ts,html,css&theme=light)](https://skillicons.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧩 Frameworks & Tools  
+[![My Skills](https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,supabase,prisma,mongodb,vercel,webflow,figma&theme=light)](https://skillicons.dev)
+
+## 🧠 Fun Fact  
+- I love building tools that make other people's lives easier — especially developers.
+- Haven't got a sis 🥀.
